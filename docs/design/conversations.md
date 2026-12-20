@@ -1,6 +1,6 @@
 # Villagers talk to each other
 
-Files: `talk.lua` (decides and shows), `talk_plan.lua` (thinking, no game access), `talk_game.lua` (everything that touches the game), `tools/test_talk.py`. Design by the author, see `PROJECT.md`. Not tried in the game yet. The words are hand-written, there is no language model.
+Files: `talk.lua` (decides and shows), `talk_plan.lua` (thinking, no game access), `talk_game.lua` (everything that touches the game), `tools/test_talk.py`. Design by the author, see `CONTINUE.md`. Not tried in the game yet. The words are hand-written, there is no language model.
 
 ## What you see
 

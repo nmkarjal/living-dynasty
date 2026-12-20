@@ -2,7 +2,9 @@
 
 A mod for **Medieval Dynasty** (single player, game version 2.7.0.3) that lets your village live on its own. People do what a village needs, builders really build, woodcutters really cut trees, and things happen that you didn't plan.
 
-**Status: beta, not released yet.** It is made by one player with a lot of AI help, and has been played in one village so far. Make a copy of your save before you try it. Anybody is welcome to continue it, see [CONTINUE.md](CONTINUE.md).
+**Status: beta, not released yet.** Played in one village so far. Make a copy of your save before you try it.
+
+> **Made with AI.** The ideas, the decisions and the playing come from one person, nmkarjal. The code, the tests and these texts were written by AI tools. If you want to continue it, with or without AI, start with [AGENTS.md](AGENTS.md) and [CONTINUE.md](CONTINUE.md).
 
 ## What it does
 
@@ -62,6 +64,14 @@ Everything can be changed or switched off in `config.txt`.
 - The mod contains no files of the game.
 - It doesn't connect to anything on the internet.
 
-## Licence
+## Use it, change it, share it
 
-MIT, see `LICENSE`. Do what you like with it.
+You are welcome to play it, change it, share it, and build your own mod on it. Three things are asked for, the [LICENSE](LICENSE) has the exact words:
+
+1. **Give credit** where people can see it: *"Based on Living Village by nmkarjal, https://github.com/nmkarjal/living-dynasty"*
+2. **Keep the license** with it.
+3. **Commercial use, or an official game?** Tell me first: [open an issue](https://github.com/nmkarjal/living-dynasty/issues). That includes the developers of Medieval Dynasty. If something in here helps you, I would love to hear about it.
+
+For free mods and forks a message is not required, but I'm happy about every one.
+
+This is a fan project. It is not made or supported by the developers or the publisher of Medieval Dynasty.

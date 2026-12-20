@@ -1,6 +1,8 @@
 # How to build a module
 
-For everybody who writes a feature of Living Village. Read this, `PROJECT.md` (vision, rules, your feature's design) and `FINDINGS.md` (what is proven about the game) first.
+For everybody who writes a feature of Living Village. Read this, `CONTINUE.md` and `docs/GAME-NOTES.md` (what is proven about the game) first.
+
+> These rules come from a time when several AI helpers worked at the same time. If you work alone, you may of course change the shared files too. Everything else holds.
 
 ## Your files, and only yours
 
@@ -12,8 +14,8 @@ For everybody who writes a feature of Living Village. Read this, `PROJECT.md` (v
 | `tools/test_<feature>.py` | Tests with a pretend village |
 | `docs/design/<feature>.md` | Short design, what is proven, what is not, known gaps |
 
-**Never edit shared files:** `core.lua`, `world.lua`, `main.lua`, `names.lua`, `demand.lua`, `actors.lua`, other modules, `config.txt`, `tools/mini_lua.py`, `tools/lua_check.py`, `PROJECT.md`,
-`FINDINGS.md`. Others work there at the same time. If you need a change there, put the exact code in your final report and whoever merges it adds it. Work around it until then.
+**Never edit shared files:** `core.lua`, `world.lua`, `main.lua`, `names.lua`, `demand.lua`, `actors.lua`, other modules, `config.txt`, `tools/mini_lua.py`, `tools/lua_check.py`, `CONTINUE.md`,
+`docs/GAME-NOTES.md`. Others work there at the same time. If you need a change there, put the exact code in your final report and whoever merges it adds it. Work around it until then.
 The mod folder is loaded by the real game, but a file that `main.lua` doesn't load does nothing.
 
 ## What a module looks like
@@ -55,7 +57,7 @@ also brings back the older data. Only use it from `worldLoaded` on, and get the 
 7. **Fair to the player:** a warning and a visible reason before anything bad. Messages are short, plain English, and never repeat within 12 in-game hours.
 8. **Never present a guess as a fact.** In code comments, docs and reports: proven, likely, or guess. Don't rely on a guess silently: check the result after the call, log it, and fall back safely.
 9. **Diagnostics:** log what you decide and why in one line each, so a single play session is enough to see what went wrong.
-10. Don't start the game, don't touch its folder or any save. Don't commit. Don't download mods or programs. Don't run Lua through other programs. No private details of the author in web requests.
+10. Try things in a copy of your save. An AI helper doesn't start the game, commit, or download anything unless its human asks.
 
 ## Style
 

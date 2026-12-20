@@ -1,21 +1,69 @@
-MIT License
+Living Village License, version 1.0
 
-Copyright (c) 2026 Living Village contributors
+Copyright (c) 2026 nmkarjal (https://github.com/nmkarjal)
+Source: https://github.com/nmkarjal/living-dynasty
+
+In short (the conditions below are what counts):
+- You may use, share and change this mod, and build your own things on it.
+- If you publish something with it or built on it, say where it comes from.
+- If it goes into a commercial product or an official game, tell the author first.
+
+
+PERMISSION
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and its documentation (the "Software"), to use, copy, modify,
+merge, publish, distribute, sublicense and sell copies of the Software, also
+as a part of other works, under the conditions below.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+
+CONDITIONS
+
+1. Keep this notice. This license and the copyright notice above stay in every
+   copy of the Software and of any substantial part of it.
+
+2. Give credit. If you publish the Software, a changed version of it, or a
+   work that contains or is built on a substantial part of it (for example a
+   mod, a game, an update of a game, or a tool), you must name the source
+   where the people who use your work can see it: in its credits, on its
+   download or store page, or in its readme. Say at least:
+
+       Based on Living Village by nmkarjal
+       https://github.com/nmkarjal/living-dynasty
+
+   If you changed it, say so. Do not make it look as if the author supports
+   you or your work.
+
+3. Tell the author first. Before you publish the Software, or a work that
+   contains or is built on a substantial part of it, in a commercial product
+   or as a part of an official release or update of Medieval Dynasty or of any
+   other game, contact the author, for example by opening an issue at
+   https://github.com/nmkarjal/living-dynasty/issues
+   You do not have to wait for an answer.
+   For free mods and forks a message is welcome, but not required.
+
+4. Changes made with AI count as changes. These conditions also apply to
+   versions that were changed, translated or rewritten with the help of AI
+   tools, as long as they contain or are built on a substantial part of the
+   Software.
+
+If you break a condition, this permission ends for you. It comes back when you
+fix it within 30 days after you found out or were told.
+
+
+WHAT THIS LICENSE DOES NOT COVER
+
+It covers the code and texts of this project. It gives no rights to Medieval
+Dynasty, its files, names or trademarks. This is a fan project. It is not made
+or supported by the developers or the publisher of the game.
+
+
+NO WARRANTY
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.

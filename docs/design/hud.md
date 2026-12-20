@@ -54,7 +54,7 @@ no messages at the top centre, questions as a real window with yes and no, villa
 | **Lua, plain Unreal parts** | UE4SS | Own look, must be styled. [ModMenu](https://github.com/mattdavida/ue4ss-ModMenu) does windows, buttons and pointer this way, also in UE 4.27 | Hardly ever | **Yes** |
 | Blueprint mod in a pak, often with Lua | Unreal editor of the same version. The player needs a second folder ([Half Sword Trainer](https://github.com/massclown/HalfSwordTrainerMod)) | Best: anything is possible, full controller support | Has to be built again | No |
 | ... in this game | The [mod loader on Nexus](https://www.nexusmods.com/medievaldynasty/mods/30) says paks are not supported, because the game's are signed (from a search result, the page itself could not be opened) | | | |
-| Window of UE4SS itself | A C++ mod for own pages ([changelog](https://github.com/UE4SS-RE/RE-UE4SS/blob/main/assets/Changelog.md)) | A tool for developers. It leaked video memory here (`PROJECT.md`) | Rarely | No |
+| Window of UE4SS itself | A C++ mod for own pages ([changelog](https://github.com/UE4SS-RE/RE-UE4SS/blob/main/assets/Changelog.md)) | A tool for developers. It leaked video memory here (`CONTINUE.md`) | Rarely | No |
 | Drawing on the canvas | A hook that runs every frame | No buttons. Against our rules | Rarely | Yes |
 | A settings menu shared by mods | A second mod to install | Settings only. Exists for Palworld and Manor Lords, none found for this game | Depends on others | Yes |
 

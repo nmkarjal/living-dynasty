@@ -1,6 +1,7 @@
 # Continue this mod
 
-Everything you need to go on. Read this first, then `docs/modules.md` (how a module is built) and `docs/GAME-NOTES.md` (what we found out about the game).
+Everything you need to go on. Read this first, then `docs/modules.md` (how a module is built), `docs/CODE-MAP.md` (every file in one line) and `docs/GAME-NOTES.md` (what we found out about the game). Working with an AI tool? Let it read `AGENTS.md` first.
+If you publish your version, please keep the credit, see `LICENSE`.
 
 ## How it is made
 

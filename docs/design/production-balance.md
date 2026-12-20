@@ -123,7 +123,7 @@ Why your Food Storage was full: in the 14:55 save, 234 water buckets at 4 kg eac
 
 ## Test in the game first
 
-1. **Tested on 2026-12-20: yes, it works** (exact formula in `FINDINGS.md`). *Original text:* **The riskiest part: can we slow down a single worker?** Every villager has a value `WorkingSpeed` (normally 1), and the production code has a matching variable. Set it to 0.71 for one level 7 worker:
+1. **Tested on 2026-12-20: yes, it works** (exact formula in `docs/GAME-NOTES.md`). *Original text:* **The riskiest part: can we slow down a single worker?** Every villager has a value `WorkingSpeed` (normally 1), and the production code has a matching variable. Set it to 0.71 for one level 7 worker:
    the menu should show 29% less. It is saved with the villager, so also check what is left of it after saving, after a season change and with the mod off.
 2. If that fails: change the base rate in the building's own product list. Not tested either.
 3. Fallback that already worked: lower the percentages, so a level 7 woodshed runs at 71%. Not pretty, because you see it in the menu.
