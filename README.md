@@ -64,6 +64,10 @@ Everything can be changed or switched off in `config.txt`.
 - The mod contains no files of the game.
 - It doesn't connect to anything on the internet.
 
+## Support
+
+If you like your living village, you can [buy me a coffee on Ko-fi](https://ko-fi.com/neook).
+
 ## Use it, change it, share it
 
 You are welcome to play it, change it, share it, and build your own mod on it. Three things are asked for, the [LICENSE](LICENSE) has the exact words:
