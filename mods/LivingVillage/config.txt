@@ -1,0 +1,204 @@
+# Living Village settings. Change a value, save the file, then press Ctrl+R in the game.
+
+# --- What you see -------------------------------------------------------
+# yes = short news below your quests, questions and the village page (F3) in a window, talks above the heads
+# no = the game's big messages at the top and lines at the bottom
+ui = yes
+# What villagers say on their own (the game's lines at the bottom) also moves above their heads
+ui_villager_lines = yes
+
+# For developers: yes = the mod only works when the game was started with -lvtest, so a real save can't be changed by accident
+only_test_profile = no
+
+# --- Production Manager -------------------------------------------------
+# yes = the module is available, no = not loaded at all
+production = yes
+
+# Who runs the workplaces?
+# spouse = your wife or husband, after you asked them (F7 next to them) and brought a gift they like
+# free = nobody needs to be asked, F7 turns the Production Manager on and off
+manager = spouse
+
+# How many days of food, water and firewood the village should have in reserve
+reserve_days = 3
+
+# Variety: share the food reserve between up to this many kinds of food. 1 = don't care about variety
+food_kinds = 5
+
+# So many different dishes are on the menu at the same time. One changes every three days
+dishes = 8
+
+# Start making new tools when the old ones last less than this many days
+tool_days = 7
+
+# Never less than this many of an item that is in use
+min_stock = 10
+
+# Items nobody used yesterday: stop at this many
+default_stock = 20
+
+# When a workplace has nothing to do, it keeps one small task at this percentage. 0 = let them rest
+keep_busy = 5
+
+# Warn when a storage is this full, in percent
+storage_warning = 90
+
+# Your own amounts, one line per item, for example:
+# target.Log = 200
+# target.Plank = 50
+
+# --- Clearing out a full storage ----------------------------------------
+# When a storage is full and something needed has no room, whoever runs the workplaces makes a little room
+clear_out = yes
+# auto = cheap things the village made itself go without asking, she asks about the rest. ask = she always asks. log = only written down
+clear_out_mode = auto
+# Only these may ever go. Nothing that costs more than 1 coin goes, even when it stands here
+clear_list = Rot, Firewood, Rock, Clay, Stick, Straw, Berry, Manure, BitterBoleteMushroom, BoleteMushroom, FlyAgaricMushroom, ParasolMushroom, RedPineMushroom, WoolyMilkcapMushroom, MorelMushroom
+# So many days of use always stay, and for so many days you can have things back (F7 at the storage)
+clear_keep_days = 7
+clear_undo_days = 2
+
+# --- Builders -----------------------------------------------------------
+# People in a Builder's Hut fetch material and build what you have placed. F4 next to a building pauses it
+builders = yes
+
+# At most this many builders walk and hammer visibly near you. The others work just as fast, you only don't see it
+builders_visible = 8
+
+# Builders also repair damaged and worn down buildings
+builders_repair = yes
+
+# --- How fast people work -----------------------------------------------
+# vanilla, balanced or realistic: how much experienced gatherers make.
+# Balanced: levels above 3 count half in woodsheds, excavation sheds, hunting, fishing, herbs and wells
+production_balance = balanced
+
+# --- Hard times ---------------------------------------------------------
+# What happens when food, water or firewood really run out
+hard_times = yes
+# relaxed, normal or hard
+hard_times_level = normal
+# log = nobody is marked sick, leaves or dies. test = try it once, only in a village you throw away.
+# real = do it, if the test passed
+hard_times_effects = log
+
+# --- Events -------------------------------------------------------------
+# Fires, storms, good and bad harvests, fever, hard and mild winters, feasts for the harvest, weddings and births. Always with a sign first
+events = yes
+# log = signs and messages as a trial, no building is touched. test = only in a village you throw away. real = the full thing
+events_mode = log
+# calm, normal or lively
+events_level = normal
+events_fire = yes
+events_feast = yes
+events_wedding = yes
+events_birth = yes
+events_storm = yes
+events_failed_harvest = yes
+events_harsh_winter = yes
+events_fever = yes
+events_good_year = yes
+events_mild_winter = yes
+
+# --- The other villages -------------------------------------------------
+# The neighbouring villages have good and bad years. Their merchants have more or less money and goods, and you can help by selling what they lack
+neighbours = yes
+# off, log = only written down, test = tries it once and puts everything back, real
+neighbours_mode = log
+# Every few days a merchant from another village comes to your market stall or fire
+merchants = yes
+merchants_mode = log
+merchants_days = 2
+# People from nearby villages walk over, look at your stall and buy something. Now and then one of yours visits them
+visitors = yes
+visitors_mode = log
+
+# --- Needs page ---------------------------------------------------------
+# F3 shows what the village is missing and the easiest way to fix it
+needs = yes
+
+# --- Conversations ------------------------------------------------------
+# Villagers talk to each other, in text
+talk = yes
+# Seconds of silence after each conversation
+talk_pause = 30
+
+# --- Hauler -------------------------------------------------------------
+# Carries goods from workplace chests to the storages, once there is room again
+hauler = yes
+# log = only writes down what it would do, real = does it
+hauler_mode = log
+
+# --- Economy ------------------------------------------------------------
+# Wages, village tax and shopping at your market stalls
+economy = yes
+# log = only works it out and writes it down, real = coins and goods really move
+economy_mode = log
+# Your share of the wages, 0 to 40 percent
+village_tax = 20
+# Up to two people walk to a stall near you
+economy_walks = yes
+
+# --- Families: more than one child --------------------------------------
+families = yes
+# yes = only says who would get a child, no = for real. A birth can't be undone
+families_test = yes
+children_max = 4
+# Years between two births
+children_gap = 2
+
+# --- Forestry -----------------------------------------------------------
+# Woodcutters walk to real trees and fell them. Trees grow back, and young ones are planted
+forestry = yes
+# At most this many woodcutters go to a tree near you at the same time
+forestry_visible = 2
+# Trees per woodcutter and day
+forestry_trees_per_day = 8
+# At most this much of the forest may be missing, in percent. It counts around every spot, so nothing is ever cleared
+forestry_most_missing = 25
+# Days until a felled tree is back. Normally 21. Only 1 right now, to see in the next session whether it works
+forestry_regrow_days = 21
+forestry_planted_max = 60
+
+# --- Big villages -------------------------------------------------------
+# Watches for villagers who freeze and writes down why. Changes nothing
+bigvillage = yes
+# Raises the building limit while you build, so this many more always fit.
+# Before you remove the mod: set it to no, load and save once
+bigvillage_cap = yes
+bigvillage_room = 5
+# Helps frozen villagers
+bigvillage_doctor = no
+# Villagers over 200 m away rest: yes, no, or test (on and off in turns, measured)
+bigvillage_rest = no
+
+# --- For testing --------------------------------------------------------
+# Items that are put into your bag when a village is loaded, one of each. Empty = nothing
+test_items =
+
+# --- Storage upgrades ---------------------------------------------------
+# F10 next to a fully built storage makes it bigger, one step at a time
+storage_upgrades = yes
+storage_step = 1000
+food_storage_size = 5000
+resource_storage_size = 8000
+
+# Price of the first step. The second costs twice as much, the third three times, and so on
+food_storage_cost = Log 15, Plank 10, Rock 20
+resource_storage_cost = Log 15, Plank 10, Rock 20
+
+# --- Roads --------------------------------------------------------------
+# Villagers near you prefer the roads you built
+roads = yes
+# off, test = watches first, then guides one, a few, everybody. real = everybody at once
+roads_mode = test
+
+# --- Homes --------------------------------------------------------------
+# Households buy shelves, candlesticks, nicer beds and so on for their own home, from their own money. Outside walls and your own
+# house are never touched
+furnishing = yes
+# log = only written down. test = try it once in the nearest house that isn't yours, only in a village you throw away. real needs economy_mode = real
+furnishing_mode = log
+# So many of each material always stay in the storage, and at most so many candlesticks in the whole village
+furnishing_keep = 10
+furnishing_lights = 40

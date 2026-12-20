@@ -1,0 +1,6 @@
+dumps/
+staging/
+release/
+__pycache__/
+mods/LivingVillage/data/*
+!mods/LivingVillage/data/readme.txt
